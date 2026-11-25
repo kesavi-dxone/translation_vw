@@ -6540,7 +6540,7 @@
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
-          "maxWidth": 624,
+          "maxWidth": 464,
           "maxLines": 1,
           "fontName": "VW Text CarUI",
           "fontSize": 40
@@ -6556,11 +6556,11 @@
     },
     {
       "name": "challenge_city_smooth_operator_description",
-      "devText": "Build an unbroken streak of urban minutes (below speed limit) with zero hard-acceleration events.",
+      "devText": "Drive under 60 km/h with zero hard acceleration for 30/60/90 minutes!",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
-          "maxWidth": 624,
+          "maxWidth": 464,
           "maxLines": 2,
           "fontName": "VW Text CarUI",
           "fontSize": 32
@@ -6576,7 +6576,727 @@
     },
     {
       "name": "challenge_city_smooth_operator_info",
-      "devText": "Drive in urban speed (below the limit) without hard acceleration.\\nEach clean minute below the speed limit adds to your streak.\\nA hard-acceleration event resets the streak to zero — keep rebuilding!\\nThe streak carries over across trips.",
+      "devText": "Maintain a smooth streak driving below 60 km/h with zero hard acceleration for 30/60/90 minutes depending on your level. Stay focused!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_clean_sheet",
+      "devText": "Clean Sheet",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_clean_sheet_description",
+      "devText": "Complete 3/5/7 flawless trips with a score of 100 in a single day.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_clean_sheet_info",
+      "devText": "Complete 3/5/7 flawless trips in one day with a perfect driving score of 100 for each trip. Achieve ultimate precision!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_delivery_champion",
+      "devText": "Delivery Champion",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_delivery_champion_description",
+      "devText": "Complete 25/35/50 weekly trips with a score of 80+.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_delivery_champion_info",
+      "devText": "Complete 25/35/50 trips with a score of 80 or higher during week. Lower scores do not fail your challenge.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_delivery_hero",
+      "devText": "Delivery hero",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_delivery_hero_description",
+      "devText": "Complete 5/7/10 short trips with a driving score of 80 or more in a single day.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_delivery_hero_info",
+      "devText": "Complete 5/7/10 short trips (up to 5 km or 5 minutes) with a driving score of 80 or higher in a single day.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_delivery_legend",
+      "devText": "Delivery legend",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_delivery_legend_description",
+      "devText": "Finish 100/150/200 trips with an 80+ score during month.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_delivery_legend_info",
+      "devText": "Complete 100/150/200 trips this month with a score of 80 or more. Trips below the threshold simply do not count.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_early_bird",
+      "devText": "Early bird",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_early_bird_description",
+      "devText": "Complete 5/7/10 consecutive morning trips (05:00-10:00) with score 80/90/100.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_early_bird_info",
+      "devText": "Complete 5/7/10 consecutive morning trips between 05:00 and 10:00, with each trip achieving a score of 80/90/100. Drive safely!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_early_bird_champion",
+      "devText": "Early bird champion",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_early_bird_champion_description",
+      "devText": "Complete 3/5/7 consecutive morning trips with a score of 95+.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_early_bird_champion_info",
+      "devText": "Complete 3/5/7 morning trips in a row between 05:00 and 10:00, with each trip achieving a high score of at least 95.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_fresh_start",
+      "devText": "Fresh start",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_fresh_start_description",
+      "devText": "Improve your monthly driving score or reach 80!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_fresh_start_info",
+      "devText": "Start the year right by improving your score compared to last month. New drivers need to reach a monthly score above 80.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_highway_star",
+      "devText": "Highway star",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_highway_star_description",
+      "devText": "Drive above 80 km/h with zero events for 30/60/90 min.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_highway_star_info",
+      "devText": "Build a smooth driving streak above 80 km/h lasting 30/60/90 minutes total per level. Any driving event resets your streak within a minute.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_long_hauler",
+      "devText": "Long Hauler",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_long_hauler_description",
+      "devText": "Complete 2 trips of at least 60/90/120 minutes each with a score above 90.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_long_hauler_info",
+      "devText": "Complete 2 extended trips lasting 60/90/120 minutes each with a driving score above 90. Maintain steady focus throughout!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_minimalist",
+      "devText": "The minimalist",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_minimalist_description",
+      "devText": "Complete at least 10 trips in 1 week with maximum 1 driving event.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_minimalist_info",
+      "devText": "Complete at least 10 trips within 1 week while keeping your total driving events to no more than 1. Enjoy a near-flawless week of smooth driving!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_night_owl",
+      "devText": "Night Owl",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_night_owl_description",
+      "devText": "Complete 3 night trips of 20+ min with a score of 80/90/100.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_night_owl_info",
+      "devText": "Complete 3 nighttime trips between 22:00 and 05:00 lasting at least 20 minutes each. Meet score requirements of 80/90/100.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_perfect_attendance",
+      "devText": "Perfect Attendance",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_perfect_attendance_description",
+      "devText": "Score 80 or higher on every school day!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_perfect_attendance_info",
+      "devText": "Complete at least one good trip with a score of 80 or above every single school day. One qualifying trip per day is all you need!",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
@@ -6594,6 +7314,7 @@
         }
       ]
     }
+    
 
   ]
 }
