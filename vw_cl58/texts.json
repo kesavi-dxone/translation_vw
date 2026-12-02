@@ -1,14 +1,14 @@
 {
-  "version": "4.4.4",
+  "version": "4.6.0",
   "meta": {
     "project": {
       "project": "OIA",
-      "cluster": "CL56",
+      "cluster": ["CL57"],
       "brand": "VOLKSWAGEN"
     },
     "app": {
       "name": "My Driving Style",
-      "version": "1.3.0"
+      "version": "1.4.0"
     },
     "supplier": {
       "name": "DXONE",
@@ -5822,7 +5822,7 @@
     },
     {
       "name": "overview_gauge_chart_empty_state_message",
-      "devText": "Start driving to\n get your score",
+      "devText": "Start driving to\\n get your score",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
@@ -6437,26 +6437,6 @@
           "maxLines": 1,
           "fontName": "VW Text CarUI",
           "fontSize": 40
-        }
-      ]
-    },
-    {
-      "name": "trophy_balance_included",
-      "devText": "included",
-      "variants": [
-        {
-          "systemVariant": "VOLKSWAGEN_12_9",
-          "maxWidth": 610,
-          "maxLines": 1,
-          "fontName": "VW Text CarUI",
-          "fontSize": 32
-        },
-        {
-          "systemVariant": "VOLKSWAGEN_15_0",
-          "maxWidth": 763,
-          "maxLines": 1,
-          "fontName": "VW Text CarUI",
-          "fontSize": 32
         }
       ]
     },
@@ -7823,7 +7803,7 @@
     },
     {
       "name": "challenge_filter_difficulty",
-      "devText": "Difficulty",
+      "devText": "Difficulty Level",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
@@ -8200,6 +8180,127 @@
           "fontSize": 40
         }
       ]
-    }
+    },
+    {
+      "name": "challenges_no_active_challenges",
+      "devText": "No Active Challenges.\\nStart your first challenge in the All or\\nRecommended tab.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 48
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 48
+        }
+      ]
+    },
+    {
+      "name": "challenge_progress_completed",
+      "devText": "Great job!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_progress_km_left",
+      "devText": "%1$d km left",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ],
+      "placeholders": [
+        {
+          "name": "number_of_km_left",
+          "value": "%1$d",
+          "example": "2"
+        }
+      ]
+    },
+    {
+      "name": "challenge_progress_minutes_left",
+      "devText": "%1$d minutes left",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ],
+      "placeholders": [
+        {
+          "name": "number_of_minutes_left",
+          "value": "%1$d",
+          "example": "2"
+        }
+      ]
+    },
+    {
+      "name": "challenge_progress_trips_left",
+      "devText": "%1$d trips left",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ],
+      "placeholders": [
+        {
+          "name": "number_of_trips_left",
+          "value": "%1$d",
+          "example": "2"
+        }
+      ]
+    } 
   ]
 }
