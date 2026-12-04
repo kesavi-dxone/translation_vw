@@ -739,7 +739,7 @@
     },
     {
       "name": "challenge_consistency_king",
-      "devText": "Consistency King",
+      "devText": "Consistency Pro",
       "variants": [
         {
           "systemVariant": "AUDI_14_5",
@@ -818,7 +818,7 @@
     },
     {
       "name": "challenge_good_effort_description",
-      "devText": "Complete 40 trips with a score above 80 regardless of the trip duration",
+      "devText": "Complete 10/20/30 consecutive trips with scores above 80.",
       "variants": [
         {
           "systemVariant": "AUDI_14_5",
@@ -826,12 +826,25 @@
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
           "fontSize": 39
+        }
+      ]
+    },
+    {
+      "name": "challenge_good_effort_info",
+      "devText": "Complete 10/20/30 trips in a row where each trip has a driving score above 80. One low score resets your streak!",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 950,
+          "maxLines": 3,
+          "fontName": "Audi Type Display High",
+          "fontSize": 28
         }
       ]
     },
     {
       "name": "challenge_consistency_king_description",
-      "devText": "Score above 90 for the past 10 trips of at least 10 minutes",
+      "devText": "Complete 3/5/10 trips (10+ min each) with score above 90.",
       "variants": [
         {
           "systemVariant": "AUDI_14_5",
@@ -839,12 +852,25 @@
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
           "fontSize": 39
+        }
+      ]
+    },
+    {
+      "name": "challenge_consistency_king_info",
+      "devText": "Complete 3/5/10 trips with a high driving score above 90. Each qualifying trip must last a minimum of 10 minutes.",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 950,
+          "maxLines": 3,
+          "fontName": "Audi Type Display High",
+          "fontSize": 28
         }
       ]
     },
     {
       "name": "challenge_braking_bad_habits_description",
-      "devText": "No hard braking events until two consecutive trips of at least 15 minutes each have been completed",
+      "devText": "Complete 2 trips in a row of at least 10/15/20 minutes each, with zero hard braking events.",
       "variants": [
         {
           "systemVariant": "AUDI_14_5",
@@ -852,12 +878,25 @@
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
           "fontSize": 39
+        }
+      ]
+    },
+    {
+      "name": "challenge_braking_bad_habits_info",
+      "devText": "Complete two consecutive trips lasting 10/15/20 minutes each with zero hard braking events. Look far ahead to coast smoothly!",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 950,
+          "maxLines": 3,
+          "fontName": "Audi Type Display High",
+          "fontSize": 28
         }
       ]
     },
     {
       "name": "challenge_gentle_glide_description",
-      "devText": "Complete a 30-minute trip with no more than one event, which can not be severe",
+      "devText": "Complete a 20/30/40 minutes trip with maximum 1 moderate event.",
       "variants": [
         {
           "systemVariant": "AUDI_14_5",
@@ -869,8 +908,21 @@
       ]
     },
     {
+      "name": "challenge_gentle_glide_info",
+      "devText": "Complete a trip of at least 20/30/40 minutes with no more than 1 hard event, restricted strictly to moderate severity. Drive carefully!",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 950,
+          "maxLines": 3,
+          "fontName": "Audi Type Display High",
+          "fontSize": 28
+        }
+      ]
+    },
+    {
       "name": "challenge_rock_steady_description",
-      "devText": "Drive without any harsh cornering events for 60 minutes",
+      "devText": "Drive for 60/90/120 minutes with zero hard cornering.",
       "variants": [
         {
           "systemVariant": "AUDI_14_5",
@@ -878,6 +930,19 @@
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
           "fontSize": 39
+        }
+      ]
+    },
+    {
+      "name": "challenge_rock_steady_info",
+      "devText": "Accumulate 60/90/120 total minutes of driving without any hard cornering events, depending on your level. Slow down gently before curves.",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 950,
+          "maxLines": 3,
+          "fontName": "Audi Type Display High",
+          "fontSize": 28
         }
       ]
     },
@@ -5330,6 +5395,84 @@
     {
       "name": "challenge_delivery_champion_info",
       "devText": "Complete 25/35/50 trips with a score of 80 or higher during week. Lower scores do not fail your challenge.",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 950,
+          "maxLines": 3,
+          "fontName": "Audi Type Display High",
+          "fontSize": 28
+        }
+      ]
+    },
+    {
+      "name": "challenge_one_pedal_drive",
+      "devText": "One Pedal Drive",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 611,
+          "maxLines": 1,
+          "fontName": "Audi Type Display High",
+          "fontSize": 37
+        }
+      ]
+    },
+    {
+      "name": "challenge_one_pedal_drive_description",
+      "devText": "Complete 1/2/3 trips of at least 20 minutes with no hard braking events.",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 611,
+          "maxLines": 2,
+          "fontName": "Audi Type Display High",
+          "fontSize": 28
+        }
+      ]
+    },
+    {
+      "name": "challenge_one_pedal_drive_info",
+      "devText": "Complete 1/2/3 trips lasting at least 20 minutes each with zero hard braking events, depending on your level. Anticipate stops ahead smoothly!",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 950,
+          "maxLines": 3,
+          "fontName": "Audi Type Display High",
+          "fontSize": 28
+        }
+      ]
+    },
+    {
+      "name": "challenge_easy_rider",
+      "devText": "Easy Rider",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 611,
+          "maxLines": 1,
+          "fontName": "Audi Type Display High",
+          "fontSize": 37
+        }
+      ]
+    },
+    {
+      "name": "challenge_easy_rider_description",
+      "devText": "Drive 45/60/75 minutes in total with no hard braking or hard acceleration.",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 611,
+          "maxLines": 2,
+          "fontName": "Audi Type Display High",
+          "fontSize": 28
+        }
+      ]
+    },
+    {
+      "name": "challenge_easy_rider_info",
+      "devText": "Maintain a calm drive for a total of 45/60/75 minutes across your trips. Avoid any hard braking or hard acceleration events to complete this peaceful challenge.",
       "variants": [
         {
           "systemVariant": "AUDI_14_5",
