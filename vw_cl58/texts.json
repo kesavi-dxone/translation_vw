@@ -358,7 +358,7 @@
     },
     {
       "name": "challenge_braking_bad_habits_description",
-      "devText": "No hard braking until two consecutive trips of at least 15 minutes each have been completed",
+      "devText": "Complete 2 trips in a row of at least 10/15/20 minutes each, with zero hard braking events.",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
@@ -373,6 +373,26 @@
           "maxLines": 4,
           "fontName": "VW Text CarUI",
           "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_braking_bad_habits_info",
+      "devText": "Complete two consecutive trips lasting 10/15/20 minutes each with zero hard braking events. Look far ahead to coast smoothly!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
         }
       ]
     },
@@ -505,7 +525,7 @@
     },
     {
       "name": "challenge_consistency_king",
-      "devText": "Consistency King",
+      "devText": "Consistency Pro",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
@@ -525,7 +545,7 @@
     },
     {
       "name": "challenge_consistency_king_description",
-      "devText": "Score above 90 for the past 10 trips of at least 10 minutes.",
+      "devText": "Complete 3/5/10 trips (10+ min each) with score above 90.",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
@@ -540,6 +560,26 @@
           "maxLines": 4,
           "fontName": "VW Text CarUI",
           "fontSize": 40
+        }
+      ]
+    },
+     {
+      "name": "challenge_consistency_king_info",
+      "devText": "Complete 3/5/10 trips with a high driving score above 90. Each qualifying trip must last a minimum of 10 minutes.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
         }
       ]
     },
@@ -565,7 +605,7 @@
     },
     {
       "name": "challenge_gentle_glide_description",
-      "devText": "Complete a 30-minute trip with no severe events",
+      "devText": "Complete a 20/30/40 minutes trip with maximum 1 moderate event.",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
@@ -580,6 +620,26 @@
           "maxLines": 4,
           "fontName": "VW Text CarUI",
           "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_gentle_glide_info",
+      "devText": "Complete a trip of at least 20/30/40 minutes with no more than 1 hard event, restricted strictly to moderate severity. Drive carefully!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
         }
       ]
     },
@@ -605,7 +665,7 @@
     },
     {
       "name": "challenge_good_effort_description",
-      "devText": "Complete 40 consecutive trips with a score above 80 regardless of the trip duration.",
+      "devText": "Complete 10/20/30 consecutive trips with scores above 80.",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
@@ -620,6 +680,26 @@
           "maxLines": 4,
           "fontName": "VW Text CarUI",
           "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_good_effort_info",
+      "devText": "Complete 10/20/30 trips in a row where each trip has a driving score above 80. One low score resets your streak!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
         }
       ]
     },
@@ -712,7 +792,7 @@
     },
     {
       "name": "challenge_rock_steady_description",
-      "devText": "Drive without any harsh cornering events for 60 minutes",
+      "devText": "Drive for 60/90/120 minutes with zero hard cornering.",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
@@ -727,6 +807,26 @@
           "maxLines": 4,
           "fontName": "VW Text CarUI",
           "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_rock_steady_info",
+      "devText": "Accumulate 60/90/120 total minutes of driving without any hard cornering events, depending on your level. Slow down gently before curves.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
         }
       ]
     },
@@ -7697,6 +7797,126 @@
     {
       "name": "challenge_weekend_vibe_info",
       "devText": "Complete 2/4/6 clean trips without any bad driving events over the weekend. Only event-free trips count toward your goal, so relax and take it easy!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_one_pedal_drive",
+      "devText": "One Pedal Drive",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_one_pedal_drive_description",
+      "devText": "Complete 1/2/3 trips of at least 20 minutes with no hard braking events.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_one_pedal_drive_info",
+      "devText": "Complete 1/2/3 trips lasting at least 20 minutes each with zero hard braking events, depending on your level. Anticipate stops ahead smoothly!",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 992,
+          "maxLines": 3,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_easy_rider",
+      "devText": "Easy Rider",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
+      "name": "challenge_easy_rider_description",
+      "devText": "Drive 45/60/75 minutes in total with no hard braking or hard acceleration.",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 464,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 624,
+          "maxLines": 2,
+          "fontName": "VW Text CarUI",
+          "fontSize": 32
+        }
+      ]
+    },
+    {
+      "name": "challenge_easy_rider_info",
+      "devText": "Maintain a calm drive for a total of 45/60/75 minutes across your trips. Avoid any hard braking or hard acceleration events to complete this peaceful challenge.",
       "variants": [
         {
           "systemVariant": "VOLKSWAGEN_12_9",
