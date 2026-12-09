@@ -8496,6 +8496,26 @@
       ]
     },
     {
+      "name": "challenges_insufficient_trophies_to_start",
+      "devText": "Earn more trophies to start this challenge",
+      "variants": [
+        {
+          "systemVariant": "VOLKSWAGEN_12_9",
+          "maxWidth": 1000,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        },
+        {
+          "systemVariant": "VOLKSWAGEN_15_0",
+          "maxWidth": 1100,
+          "maxLines": 1,
+          "fontName": "VW Text CarUI",
+          "fontSize": 40
+        }
+      ]
+    },
+    {
       "name": "challenge_progress_trips_left",
       "devText": "%1$d trips left",
       "variants": [

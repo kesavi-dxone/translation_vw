@@ -5928,6 +5928,19 @@
       ]
     },
     {
+      "name": "challenges_insufficient_trophies_to_start",
+      "devText": "Earn more trophies to start this challenge",
+      "variants": [
+        {
+          "systemVariant": "AUDI_14_5",
+          "maxWidth": 562,
+          "maxLines": 1,
+          "fontName": "Audi Type Display High Light",
+          "fontSize": 36
+        }
+      ]
+    },
+    {
       "name": "challenges_no_trophies_available",
       "devText": "Complete a few starter challenges in All tab to earn your first trophies and access exclusive seasonal challenges with higher rewards.",
       "variants": [
