@@ -25,7 +25,7 @@
       "devText": "Overview",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -38,7 +38,7 @@
       "devText": "Trips",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -51,7 +51,7 @@
       "devText": "Rank",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -64,7 +64,7 @@
       "devText": "Challenges",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -78,7 +78,7 @@
       "devText": "Offers",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 450,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -91,7 +91,7 @@
       "devText": "Driver score",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 450,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -104,7 +104,7 @@
       "devText": "Trophies",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -117,7 +117,7 @@
       "devText": "Not available",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -130,7 +130,7 @@
       "devText": "Offer available",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -143,7 +143,7 @@
       "devText": "Current Rank",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 450,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -156,7 +156,7 @@
       "devText": "less than seven days ago",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -169,7 +169,7 @@
       "devText": "One to four weeks ago",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -182,7 +182,7 @@
       "devText": "More than four weeks ago",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -195,7 +195,7 @@
       "devText": "%1$s events - %2$s km - %3$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -225,7 +225,7 @@
       "devText": "No events - %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -245,7 +245,7 @@
       "devText": "Trip events",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 400,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -258,7 +258,7 @@
       "devText": "Great Job!\nYou had a perfect trip and didn't trigger any events - Keep it up!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 400,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -271,7 +271,7 @@
       "devText": "Trip score",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -284,7 +284,7 @@
       "devText": "Max G-Force",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 270,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -297,7 +297,7 @@
       "devText": "Average Speed",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 400,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -310,7 +310,7 @@
       "devText": "Trip Duration",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 270,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -323,7 +323,7 @@
       "devText": "Trip Distance",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 270,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -337,7 +337,7 @@
       "devText": "Time",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -350,7 +350,7 @@
       "devText": "Speed",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -363,7 +363,7 @@
       "devText": "Duration",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -377,7 +377,7 @@
       "devText": "Hard Braking",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -390,7 +390,7 @@
       "devText": "Severe Braking",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -403,7 +403,7 @@
       "devText": "Hard Acceleration",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -416,7 +416,7 @@
       "devText": "Severe Acceleration",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -429,7 +429,7 @@
       "devText": "Harsh Cornering",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -442,7 +442,7 @@
       "devText": "Severe Cornering",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -455,7 +455,7 @@
       "devText": "Seat Belt Unbuckled",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -468,7 +468,7 @@
       "devText": "Unknown event",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 900,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -481,7 +481,7 @@
       "devText": "Rank",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -495,7 +495,7 @@
       "devText": "Not available while driving",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 550,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -509,7 +509,7 @@
       "devText": "Description",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -523,7 +523,7 @@
       "devText": "Casual driver",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -536,7 +536,7 @@
       "devText": "Comfortable navigator",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -549,7 +549,7 @@
       "devText": "Attentive chauffeur",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -562,7 +562,7 @@
       "devText": "Green Roller",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -575,7 +575,7 @@
       "devText": "Cool Cruiser",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -588,7 +588,7 @@
       "devText": "Smooth Operator",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -601,7 +601,7 @@
       "devText": "Road Champion",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -615,7 +615,7 @@
       "devText": "The Casual Driver is a laid-back traveler, enjoying his journey while focusing on getting to their destination in a timely manner",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -628,7 +628,7 @@
       "devText": "A Comfortable Navigator is a driver who ensures passengers are at ease throughout the ride.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -641,7 +641,7 @@
       "devText": "The Attentive Chauffeur is a diligent and safety-conscious driver. Their commitment to safety makes them a reliable choice for any trip.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -654,7 +654,7 @@
       "devText": "The Green Roller is a driver with a gentle touch on the wheel, skillfully navigating the road with a focus on precision and safety.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -667,7 +667,7 @@
       "devText": "Cool Cruisers bring a sense of style to the road. They handle their vehicle with grace and finesse, making driving look effortless.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -680,7 +680,7 @@
       "devText": "A Smooth Operator is the master of a fluid and seamless driving experience, ensuring a smooth and comfortable ride for all.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -693,7 +693,7 @@
       "devText": "The Road Champion is the pinnacle of driving excellence. They conquer the road with unwavering skill and precision.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -707,7 +707,7 @@
       "devText": "Break it Down",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -720,7 +720,7 @@
       "devText": "Comfortable Joe",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -733,7 +733,7 @@
       "devText": "Good Effort",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -746,7 +746,7 @@
       "devText": "Consistency Pro",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -759,7 +759,7 @@
       "devText": "Braking Bad Habits",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -772,7 +772,7 @@
       "devText": "Gentle Glide",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -785,7 +785,7 @@
       "devText": "Rock Steady",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -799,7 +799,7 @@
       "devText": "Avoid hard breaking in one trip of at least 20 minutes",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -812,7 +812,7 @@
       "devText": "Drive without hard breaking or hard acceleration for 45 minutes",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -825,7 +825,7 @@
       "devText": "Complete 10/20/30 consecutive trips with scores above 80.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -838,7 +838,7 @@
       "devText": "Complete 10/20/30 trips in a row where each trip has a driving score above 80. One low score resets your streak!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -851,7 +851,7 @@
       "devText": "Complete 3/5/10 trips (10+ min each) with score above 90.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -864,7 +864,7 @@
       "devText": "Complete 3/5/10 trips with a high driving score above 90. Each qualifying trip must last a minimum of 10 minutes.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -877,7 +877,7 @@
       "devText": "Complete 2 trips in a row of at least 10/15/20 minutes each, with zero hard braking events.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -890,7 +890,7 @@
       "devText": "Complete two consecutive trips lasting 10/15/20 minutes each with zero hard braking events. Look far ahead to coast smoothly!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -903,7 +903,7 @@
       "devText": "Complete a 20/30/40 minutes trip with maximum 1 moderate event.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -916,7 +916,7 @@
       "devText": "Complete a trip of at least 20/30/40 minutes with no more than 1 hard event, restricted strictly to moderate severity. Drive carefully!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -929,7 +929,7 @@
       "devText": "Drive for 60/90/120 minutes with zero hard cornering.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -942,7 +942,7 @@
       "devText": "Accumulate 60/90/120 total minutes of driving without any hard cornering events, depending on your level. Slow down gently before curves.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -956,7 +956,7 @@
       "devText": "%1$s% Completed",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -977,7 +977,7 @@
       "devText": "Not completed",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 4,
           "fontName": "Audi Type Display High Light",
@@ -991,7 +991,7 @@
       "devText": "Short night trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1012,7 +1012,7 @@
       "devText": "Short night round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1033,7 +1033,7 @@
       "devText": "Short early morning trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1054,7 +1054,7 @@
       "devText": "Short early morning round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1075,7 +1075,7 @@
       "devText": "Short morning trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1096,7 +1096,7 @@
       "devText": "Short morning round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1117,7 +1117,7 @@
       "devText": "Short late morning trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1138,7 +1138,7 @@
       "devText": "Short late morning round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1159,7 +1159,7 @@
       "devText": "Short early afternoon trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1180,7 +1180,7 @@
       "devText": "Short early afternoon round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1201,7 +1201,7 @@
       "devText": "Short afternoon trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1222,7 +1222,7 @@
       "devText": "Short afternoon round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1243,7 +1243,7 @@
       "devText": "Short late afternoon trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1264,7 +1264,7 @@
       "devText": "Short late afternoon round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1285,7 +1285,7 @@
       "devText": "Short evening trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1306,7 +1306,7 @@
       "devText": "Short evening round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1327,7 +1327,7 @@
       "devText": "Short late evening trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1348,7 +1348,7 @@
       "devText": "Short late evening round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1369,7 +1369,7 @@
       "devText": "Night trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1390,7 +1390,7 @@
       "devText": "Night round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1411,7 +1411,7 @@
       "devText": "Early morning trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1432,7 +1432,7 @@
       "devText": "Early morning round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1453,7 +1453,7 @@
       "devText": "Morning trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1474,7 +1474,7 @@
       "devText": "Morning round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1495,7 +1495,7 @@
       "devText": "Late morning trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1516,7 +1516,7 @@
       "devText": "Late morning round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1537,7 +1537,7 @@
       "devText": "Early afternoon trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1558,7 +1558,7 @@
       "devText": "Early afternoon round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1579,7 +1579,7 @@
       "devText": "Afternoon trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1600,7 +1600,7 @@
       "devText": "Afternoon round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1621,7 +1621,7 @@
       "devText": "Late afternoon trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1642,7 +1642,7 @@
       "devText": "Late afternoon round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1663,7 +1663,7 @@
       "devText": "Evening trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1684,7 +1684,7 @@
       "devText": "Evening round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1705,7 +1705,7 @@
       "devText": "Late evening trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1726,7 +1726,7 @@
       "devText": "Late evening round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1747,7 +1747,7 @@
       "devText": "Long night trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1768,7 +1768,7 @@
       "devText": "Long night round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1789,7 +1789,7 @@
       "devText": "Long early morning trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1810,7 +1810,7 @@
       "devText": "Long early morning round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1831,7 +1831,7 @@
       "devText": "Long morning trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1852,7 +1852,7 @@
       "devText": "Long morning round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1873,7 +1873,7 @@
       "devText": "Long late morning trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1894,7 +1894,7 @@
       "devText": "Long late morning round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1915,7 +1915,7 @@
       "devText": "Long early afternoon trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1936,7 +1936,7 @@
       "devText": "Long early afternoon round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1957,7 +1957,7 @@
       "devText": "Long afternoon trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1978,7 +1978,7 @@
       "devText": "Long afternoon round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -1999,7 +1999,7 @@
       "devText": "Long late afternoon trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2020,7 +2020,7 @@
       "devText": "Long late afternoon round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2041,7 +2041,7 @@
       "devText": "Long evening trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2062,7 +2062,7 @@
       "devText": "Long evening round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2083,7 +2083,7 @@
       "devText": "Long late evening trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2104,7 +2104,7 @@
       "devText": "Long late evening round trip at %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2125,7 +2125,7 @@
       "devText": "About us",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1582,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2139,7 +2139,7 @@
       "devText": "Data protection notes",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1582,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2153,7 +2153,7 @@
       "devText": "Open Source Software Notice",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1582,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2167,7 +2167,7 @@
       "devText": "Software Version %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1582,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2188,7 +2188,7 @@
       "devText": "Open Source Software Notice",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1582,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2202,7 +2202,7 @@
       "devText": "For your safety, this function is not available while driving",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2216,7 +2216,7 @@
       "devText": "Hard Braking",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2229,7 +2229,7 @@
       "devText": "Severe Braking",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2242,7 +2242,7 @@
       "devText": "Hard Acceleration",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2255,7 +2255,7 @@
       "devText": "Severe Acceleration",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2268,7 +2268,7 @@
       "devText": "Harsh Cornering",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2281,7 +2281,7 @@
       "devText": "Severe Cornering",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2294,7 +2294,7 @@
       "devText": "Seat Belt Unbuckled",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2307,7 +2307,7 @@
       "devText": "Unknown event",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2320,7 +2320,7 @@
       "devText": "Settings",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2333,7 +2333,7 @@
       "devText": "Settings",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2346,7 +2346,7 @@
       "devText": "Please grant location permissions to ensure app functionality",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2359,7 +2359,7 @@
       "devText": "Trip visualization",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2372,7 +2372,7 @@
       "devText": "The displayed GPS-track is an abstract visualization of your trip, based on your turns, coordinates, and time. It normalizes turns so that your route is always displayable from the left to the right and it shows when your events occurred relevant to the time and distance of the trip.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 822,
           "maxLines": 7,
           "fontName": "Audi Type Display High Light",
@@ -2385,7 +2385,7 @@
       "devText": "Start",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2398,7 +2398,7 @@
       "devText": "End",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 200,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2411,7 +2411,7 @@
       "devText": "Last completed on",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2424,7 +2424,7 @@
       "devText": "Completed during last trip",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2437,7 +2437,7 @@
       "devText": "This insurance might be of interest.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1710,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2450,7 +2450,7 @@
       "devText": "The Casual Driver is a laid-back traveler, enjoying his journey while focusing on getting to their destination in a timely manner",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -2463,7 +2463,7 @@
       "devText": "A Comfortable Navigator is a driver who ensures passengers are at ease throughout the ride.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -2476,7 +2476,7 @@
       "devText": "The Attentive Chauffeur is a diligent and safety-conscious driver. Their commitment to safety makes them a reliable choice for any trip.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -2489,7 +2489,7 @@
       "devText": "The Green Roller is a driver with a gentle touch on the wheel, skillfully navigating the road with a focus on precision and safety.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -2502,7 +2502,7 @@
       "devText": "Cool Cruisers bring a sense of style to the road. They handle their vehicle with grace and finesse, making driving look effortless.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -2515,7 +2515,7 @@
       "devText": "A Smooth Operator is the master of a fluid and seamless driving experience, ensuring a smooth and comfortable ride for all.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 5,
           "fontName": "Audi Type Display High Light",
@@ -2528,7 +2528,7 @@
       "devText": "My Driving Style",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2541,7 +2541,7 @@
       "devText": "Accept",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2554,7 +2554,7 @@
       "devText": "Decline",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2567,7 +2567,7 @@
       "devText": "Not now",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2580,7 +2580,7 @@
       "devText": "Loading...",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2593,7 +2593,7 @@
       "devText": "Unable to retrieve document text",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2606,7 +2606,7 @@
       "devText": "Grant permission",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2619,7 +2619,7 @@
       "devText": "Exit app",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2632,7 +2632,7 @@
       "devText": "The My Driving Style App requires access to your device\\'s GPS to accurately analyze your driving behavior and to provide key features such as challenges, driver analytics, and other gamification elements. This data is essential for ensuring the app functions as intended. Without location permission, these features cannot be enabled, and the app will not be usable.\\n\\nTo proceed, please grant the permission by following the click path:\\n\\nOpen Settings > Permissions > Location > Allow all the time > Return to App",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1400,
           "maxLines": 10,
           "fontName": "Audi Type Display High Light",
@@ -2645,7 +2645,7 @@
       "devText": "The My Driving Style App requires permission to notifications in order to keep you informed about important updates, relevant changes, and exclusive offerings. Enabling notifications ensures that the My Driving Style App works as intended and that you don’t miss out on key information related to your driving analytics and app features. Without this permission, you may not receive essential alerts.\\n\\nTo proceed, please grant the permission by following the click path:\\n\\nGrant Permission > Allow",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1400,
           "maxLines": 10,
           "fontName": "Audi Type Display High Light",
@@ -2658,7 +2658,7 @@
       "devText": "The My Driving Style App requires permission to notifications in order to keep you informed about important updates, relevant changes, and exclusive offerings. Enabling notifications ensures that the My Driving Style App works as intended and that you don’t miss out on key information related to your driving analytics and app features. Without this permission, you may not receive essential alerts.\\n\\nTo proceed, please grant the permission by following the click path:\\n\\nOpen settings >  Activate Notification toggle",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1400,
           "maxLines": 10,
           "fontName": "Audi Type Display High Light",
@@ -2671,7 +2671,7 @@
       "devText": "Open settings",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 10,
           "fontName": "Audi Type Display High Light",
@@ -2684,7 +2684,7 @@
       "devText": "Network error\\nClick here to retry",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2697,7 +2697,7 @@
       "devText": "Terms of use",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2710,7 +2710,7 @@
       "devText": "Terms of use",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1561,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2723,7 +2723,7 @@
       "devText": "Permission needed",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2736,7 +2736,7 @@
       "devText": "A new version of the My Driving Style app is now available on the App Store. You're welcome to continue using the current version, but we recommend updating to the latest version for the best experience and improved security.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 6,
           "fontName": "Audi Type Display High Light",
@@ -2749,7 +2749,7 @@
       "devText": "A new Version is Available!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2762,7 +2762,7 @@
       "devText": "To continue using the My Driving Style app, please install the latest version from the App Store.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 6,
           "fontName": "Audi Type Display High Light",
@@ -2775,7 +2775,7 @@
       "devText": "Update required",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2788,7 +2788,7 @@
       "devText": "Close",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2801,7 +2801,7 @@
       "devText": "Update application",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2814,7 +2814,7 @@
       "devText": "%1$s's",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2834,7 +2834,7 @@
       "devText": "%1$s\\n%2$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2859,7 +2859,7 @@
       "devText": "Driving score Service",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2872,7 +2872,7 @@
       "devText": "The Driving Score Service is currently active",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2885,7 +2885,7 @@
       "devText": "New driving statistic available",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2898,7 +2898,7 @@
       "devText": "Click to view details",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2911,7 +2911,7 @@
       "devText": "No trips logged yet.\\nPlease complete a trip to view your trip details.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -2924,7 +2924,7 @@
       "devText": "Revoke consent",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2937,7 +2937,7 @@
       "devText": "Confirmation",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 750,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2950,7 +2950,7 @@
       "devText": "Revoking your consent will disable the functionality of the My Driving Style app, including the collection and analysis of your driving data.\\n\\nAre you sure you want to proceed with revoking your consent?",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 918,
           "maxLines": 6,
           "fontName": "Audi Type Display High Light",
@@ -2963,7 +2963,7 @@
       "devText": "Cancel",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2976,7 +2976,7 @@
       "devText": "Close",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -2989,7 +2989,7 @@
       "devText": "View later",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3002,7 +3002,7 @@
       "devText": "The app received critical error. To continue using it, please open settings and clear the app storage.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 6,
           "fontName": "Audi Type Display High Light",
@@ -3015,7 +3015,7 @@
       "devText": "For your safety, limited operation while driving.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 2,
           "fontName": "Audi Type Display High Light",
@@ -3028,7 +3028,7 @@
       "devText": "%1$s ✓",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3048,7 +3048,7 @@
       "devText": "Do you already know the Audi insurance?\\nScan the QR-code and learn more online, or get more information by phone.\\nService-hotline %1$s %2$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1000,
           "maxLines": 6,
           "fontName": "Audi Type Display High Light",
@@ -3073,7 +3073,7 @@
       "devText": "You are a great driver!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 990,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3086,7 +3086,7 @@
       "devText": "Retry",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 787,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3099,7 +3099,7 @@
       "devText": "Close",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 787,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3112,7 +3112,7 @@
       "devText": "A network error occurred. Please try again.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1638,
           "maxLines": 7,
           "fontName": "Audi Type Display High Light",
@@ -3126,7 +3126,7 @@
       "devText": "A network error occurred. Error code: %1$s.\nIf the problem continues, please contact customer support and provide this code.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1638,
           "maxLines": 7,
           "fontName": "Audi Type Display High Light",
@@ -3146,7 +3146,7 @@
       "devText": "Consents for using the app",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1710,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3159,7 +3159,7 @@
       "devText": "I hereby accept the aforementioned Terms of use for the use of the “My Driving Style” app.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1495,
           "maxLines": 3,
           "fontName": "Audi Type Display High Light",
@@ -3172,7 +3172,7 @@
       "devText": "I am aware, that my right of withdrawal expires prematurely when the contractual partner begins to fulfil the contract.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1495,
           "maxLines": 6,
           "fontName": "Audi Type Display High Light",
@@ -3185,7 +3185,7 @@
       "devText": "Terms of use",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 990,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3198,7 +3198,7 @@
       "devText": "Terms of use",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1470,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3211,7 +3211,7 @@
       "devText": "About us",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1590,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3224,7 +3224,7 @@
       "devText": "Volkswagen Insurance Brokers GmbH\nRegistered Seat: Braunschweig\nRegistration Court: Amtsgericht Braunschweig\nCommercial Register No.: 100038\nExecutive Director: Thorsten Krüger, Armin Stückemann\nConcession Sec. 34d Abs. 1 German Trade, Commerce and Industry Regulation Act (GewO) (Insurance Brokerage)\nissued by Chamber of Industry and Commerce (IHK) Braunschweig, Brabandtstraße 11, 38100 Braunschweig\nInsurance Broking Register Number: D-RA0O-8H1NW-91\nwww.vermittlerregister.info\n\nCode of Professional Conduct:\n- Sec. 34d German Trade, Commerce and Industry Regulation Act (GewO)\n- Sec. 59-68 German Insurance Contract Act  (VVG)\n- German Insurance Broking Regulation (VersVermV)\n\nPrivacy Policy: https://www.vwfs.de/metaseiten/datenschutz.html.\n\nImportant Note: The above information is automatically added to this e-mail. This addition does not constitute a representation that the content of this e-mail is legally relevant and/or is intended to be legally binding upon Volkswagen Insurance Brokers GmbH.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1638,
           "maxLines": 50,
           "fontName": "Audi Type Display High Light",
@@ -3237,7 +3237,7 @@
       "devText": "Marketing preferences",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1582,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3250,7 +3250,7 @@
       "devText": "Marketing preferences",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1590,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3263,7 +3263,7 @@
       "devText": "As described in Section 2.2 of the General Terms  of Use  of the \"My Driving Style\" app and in Section 6 of our data protection notes, we would like to inform you about offers for selected services and products from us, our partners and other third parties (e.g. cooperation partners and companies from the following industries: banking, leasing,  Insurance and Mobility).\n\nBy deactivating Marketing, you object to the future display of direct marketing in the \"My Driving Style\" app. If you would like to receive offers for selected services and products from us, our partners, and other third parties (see section 6 of the data protection notes) that are customized for you, you can change this setting at any time",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1618,
           "maxLines": 50,
           "fontName": "Audi Type Display High Light",
@@ -3276,7 +3276,7 @@
       "devText": "Marketing activated",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 562,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3289,7 +3289,7 @@
       "devText": "Marketing deactivated",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 562,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3302,7 +3302,7 @@
       "devText": "Activate marketing",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1634,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3315,7 +3315,7 @@
       "devText": "Deactivate marketing",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1634,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3328,7 +3328,7 @@
       "devText": "Download",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 777,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3341,7 +3341,7 @@
       "devText": "Download Data protection notes",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1470,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3354,7 +3354,7 @@
       "devText": "Scan the QR code on the right with your phone to download the Data protection notes.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 481,
           "maxLines": 10,
           "fontName": "Audi Type Display High Light",
@@ -3367,7 +3367,7 @@
       "devText": "Download Terms of use",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1470,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3380,7 +3380,7 @@
       "devText": "Scan the QR code on the right with your phone to download the Terms of use",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 481,
           "maxLines": 10,
           "fontName": "Audi Type Display High Light",
@@ -3393,7 +3393,7 @@
       "devText": "Terms of use",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1470,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3407,7 +3407,7 @@
       "devText": "Action required:",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3420,7 +3420,7 @@
       "devText": "please open the app to keep using it",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 3,
           "fontName": "Audi Type Display High Light",
@@ -3433,7 +3433,7 @@
       "devText": "Updated terms of use available",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1590,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3446,7 +3446,7 @@
       "devText": "Action required: Terms of use update",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1590,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -3459,7 +3459,7 @@
       "devText": "If the update isn't available yet, please try again later.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1200,
           "maxLines": 6,
           "fontName": "Audi Type Display High Light",
@@ -3472,7 +3472,7 @@
       "devText": "Driving Statistics",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1590,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3485,7 +3485,7 @@
       "devText": "No data\nStart driving to get your score",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1590,
           "maxLines": 5,
           "fontName": "Audi Type Display High",
@@ -3498,7 +3498,7 @@
       "devText": "Total distance driven",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3511,7 +3511,7 @@
       "devText": "Total time driven",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3524,7 +3524,7 @@
       "devText": "Average speed",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 332,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3537,7 +3537,7 @@
       "devText": "km",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3550,7 +3550,7 @@
       "devText": "h",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3563,7 +3563,7 @@
       "devText": "m",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3576,7 +3576,7 @@
       "devText": "km/h",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3589,7 +3589,7 @@
       "devText": "Total amount of trips",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3602,7 +3602,7 @@
       "devText": "Perfect trips",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3615,7 +3615,7 @@
       "devText": "Longest trip",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3628,7 +3628,7 @@
       "devText": "Last trip distance",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3641,7 +3641,7 @@
       "devText": "Score details",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3671,7 +3671,7 @@
       ],
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 328,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3701,7 +3701,7 @@
       ],
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 328,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3731,7 +3731,7 @@
       ],
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 328,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3744,7 +3744,7 @@
       "devText": "Total amount of events triggered",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 495,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3757,7 +3757,7 @@
       "devText": "Acceleration",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3770,7 +3770,7 @@
       "devText": "Braking",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3783,7 +3783,7 @@
       "devText": "Cornering",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3796,7 +3796,7 @@
       "devText": "Overview",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 137,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3809,7 +3809,7 @@
       "devText": "Details",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 137,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3822,7 +3822,7 @@
       "devText": "Month",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 171,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3835,7 +3835,7 @@
       "devText": "Year",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 171,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3848,7 +3848,7 @@
       "devText": "Average score",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3861,7 +3861,7 @@
       "devText": "Distance driven",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3874,7 +3874,7 @@
       "devText": "Time driven",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 305,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3887,7 +3887,7 @@
       "devText": "Insurance",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1590,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3900,7 +3900,7 @@
       "devText": "Policy number",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 707,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3913,7 +3913,7 @@
       "devText": "Start date",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 301,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3926,7 +3926,7 @@
       "devText": "End date",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 301,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3939,7 +3939,7 @@
       "devText": "Claim hotline (24 hours)",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 366,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3952,7 +3952,7 @@
       "devText": "Customer support",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 366,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3965,7 +3965,7 @@
       "devText": "Insurance details saved",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1100,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3978,7 +3978,7 @@
       "devText": "Email",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 389,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -3991,7 +3991,7 @@
       "devText": "Save",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 707,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4004,7 +4004,7 @@
       "devText": "Edit",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 707,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4017,7 +4017,7 @@
       "devText": "Add insurance",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 707,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4030,7 +4030,7 @@
       "devText": "Insurance",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 200,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4043,7 +4043,7 @@
       "devText": "seconds",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 213,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4063,7 +4063,7 @@
       ],
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 213,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4076,7 +4076,7 @@
       "devText": "Select",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 779,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4089,7 +4089,7 @@
       "devText": "Select start date",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 779,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4102,7 +4102,7 @@
       "devText": "Select end date",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 779,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4115,7 +4115,7 @@
       "devText": "km",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 204,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4128,7 +4128,7 @@
       "devText": "km",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 356,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4141,7 +4141,7 @@
       "devText": "at %1$sh %2$s min",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 356,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4166,7 +4166,7 @@
       "devText": "at %1$s min",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 356,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4186,7 +4186,7 @@
       "devText": "g",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 204,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4199,7 +4199,7 @@
       "devText": "h ",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 102,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4212,7 +4212,7 @@
       "devText": "m",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 102,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4225,7 +4225,7 @@
       "devText": "km/h",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 204,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4238,7 +4238,7 @@
       "devText": "%1$s events | ~ %2$s km | %3$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1373,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4268,7 +4268,7 @@
       "devText": "Monthly score",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 474,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4281,7 +4281,7 @@
       "devText": "Start driving to\n get your score",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 280,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4294,7 +4294,7 @@
       "devText": "Sign in required",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1710,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4307,7 +4307,7 @@
       "devText": "You can't use this app while you're signed out.\nPlease sign in to myAudi account to continue.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1630,
           "maxLines": 6,
           "fontName": "Audi Type Display High",
@@ -4320,7 +4320,7 @@
         "devText": "Remove Trip Details",
         "variants": [
             {
-            "systemVariant": "AUDI_14_5",
+            "systemVariant": "AUDI_12_8",
             "maxWidth": 750,
             "maxLines": 1,
             "fontName": "Audi Type Display High",
@@ -4333,7 +4333,7 @@
       "devText": "Do you want to remove details from trip title?",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 918,
           "maxLines": 6,
           "fontName": "Audi Type Display High",
@@ -4346,7 +4346,7 @@
       "devText": "You can't use this app while you're signed out.\n\nPlease sign in to myAudi account to continue.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1698,
           "maxLines": 10,
           "fontName": "Audi Type Display High",
@@ -4359,7 +4359,7 @@
       "devText": "Sign in required",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1710,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4372,7 +4372,7 @@
       "devText": "Yes",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4385,7 +4385,7 @@
       "devText": "No",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 300,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4398,7 +4398,7 @@
       "devText": "Score",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 320,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4411,7 +4411,7 @@
       "devText": "Months",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4424,7 +4424,7 @@
       "devText": "Days",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4437,7 +4437,7 @@
       "devText": "Your active challenges will appear here",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 474,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4450,7 +4450,7 @@
       "devText": "Insurance details saved",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1100,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4463,7 +4463,7 @@
       "devText": "No saved details",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1100,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4476,7 +4476,7 @@
       "devText": "%d trip",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4489,7 +4489,7 @@
       "devText": "%d trips",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4502,7 +4502,7 @@
       "devText": "Active",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 490,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4515,7 +4515,7 @@
       "devText": "Recommended",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 490,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4528,7 +4528,7 @@
       "devText": "All",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 490,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4541,7 +4541,7 @@
       "devText": "+ %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 140,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4561,7 +4561,7 @@
       "devText": "- %1$s",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 140,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4581,7 +4581,7 @@
       "devText": "Start",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 932,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4594,7 +4594,7 @@
       "devText": "Restart",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 932,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4607,7 +4607,7 @@
       "devText": "Failed",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 155,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4620,7 +4620,7 @@
       "devText": "In progress",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 155,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4633,7 +4633,7 @@
       "devText": "Completed",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 155,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4646,7 +4646,7 @@
       "devText": "No Active Challenges.\nStart your first challenge in the All or\nRecommended tab.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 700,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4659,7 +4659,7 @@
       "devText": "N/A",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4672,7 +4672,7 @@
       "devText": "The minimalist",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4685,7 +4685,7 @@
       "devText": "Complete at least 10 trips in 1 week with maximum 1 driving event",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -4698,7 +4698,7 @@
       "devText": "Complete at least 10 trips within 1 week while keeping your total driving events to no more than 1. Enjoy a near-flawless week of smooth driving!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4711,7 +4711,7 @@
       "devText": "Rising star",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4724,7 +4724,7 @@
       "devText": "Improve or equal your trip score 3/5/8 times in a row.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -4737,7 +4737,7 @@
       "devText": "Improve or match your previous trip score 3/5/8 times consecutively. Each qualifying trip must be at least 1 km long.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4750,7 +4750,7 @@
       "devText": "City Smooth Operator",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4763,7 +4763,7 @@
       "devText": "Drive under 60 km/h with zero hard acceleration for 30/60/90 minutes!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -4776,7 +4776,7 @@
       "devText": "Maintain a smooth streak driving below 60 km/h with zero hard acceleration for 30/60/90 minutes depending on your level. Stay focused!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4789,7 +4789,7 @@
       "devText": "Highway Star",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4802,7 +4802,7 @@
       "devText": "Drive above 80 km/h with zero events for 30/60/90 min.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -4815,7 +4815,7 @@
       "devText": "Build a smooth driving streak above 80 km/h lasting 30/60/90 minutes total per level. Any driving event resets your streak within a minute.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4828,7 +4828,7 @@
       "devText": "Night Owl",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4841,7 +4841,7 @@
       "devText": "Complete 3 night trips of 20+ min with a score of 80/90/100.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -4854,7 +4854,7 @@
       "devText": "Complete 3 nighttime trips between 22:00 and 05:00 lasting at least 20 minutes each. Meet score requirements of 80/90/100.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4867,7 +4867,7 @@
       "devText": "Long Hauler",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4880,7 +4880,7 @@
       "devText": "Complete 2 trips of at least 60/90/120 minutes each with a score above 90.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -4893,7 +4893,7 @@
       "devText": "Complete 2 extended trips lasting 60/90/120 minutes each with a driving score above 90. Maintain steady focus throughout!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4906,7 +4906,7 @@
       "devText": "Early Bird",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4919,7 +4919,7 @@
       "devText": "Complete 5/7/10 consecutive morning trips (05:00-10:00) with score 80/90/100.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -4932,7 +4932,7 @@
       "devText": "Complete 5/7/10 consecutive morning trips between 05:00 and 10:00, with each trip achieving a score of 80/90/100. Drive safely!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4945,7 +4945,7 @@
       "devText": "Early Bird Champion",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4958,7 +4958,7 @@
       "devText": "Complete 3/5/7 consecutive morning trips with a score of 95+.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -4971,7 +4971,7 @@
       "devText": "Complete 3/5/7 morning trips in a row between 05:00 and 10:00, with each trip achieving a high score of at least 95.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -4984,7 +4984,7 @@
       "devText": "Clean Sheet",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -4997,7 +4997,7 @@
       "devText": "Complete 3/5/7 flawless trips with a score of 100 in a single day.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5010,7 +5010,7 @@
       "devText": "Complete 3/5/7 flawless trips in one day with a perfect driving score of 100 for each trip. Achieve ultimate precision!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5024,7 +5024,7 @@
       "devText": "Delivery Hero",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5037,7 +5037,7 @@
       "devText": "Complete 5/7/10 short trips with a driving score of 80 or more in a single day.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5050,7 +5050,7 @@
       "devText": "Complete 5/7/10 short trips (up to 5 km or 5 minutes) with a driving score of 80 or higher in a single day.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5063,7 +5063,7 @@
       "devText": "Rush Hour Hero",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5076,7 +5076,7 @@
       "devText": "Complete 6 rush hour trips with a score of 80/90/100.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5089,7 +5089,7 @@
       "devText": "Complete 6 rush-hour trips (3 morning and 3 afternoon between 06:30-09:00 or 16:00-18:30) with score targets of 80/90/100.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5102,7 +5102,7 @@
       "devText": "School Bus",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5115,7 +5115,7 @@
       "devText": "Complete 10 clean trips with no harsh braking or acceleration!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5128,7 +5128,7 @@
       "devText": "Drive safely through September without any harsh braking or acceleration events. Complete 10 clean trips to finish the challenge.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5141,7 +5141,7 @@
       "devText": "Straight-A Driver",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5154,7 +5154,7 @@
       "devText": "Maintain a score of 85 or higher for 5 trips in a row!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5167,7 +5167,7 @@
       "devText": "Achieve 5 consecutive trips with a score of 85 or more. One low score will reset your active streak, so stay focused on every single trip!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5180,7 +5180,7 @@
       "devText": "Top of the Class",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5193,7 +5193,7 @@
       "devText": "Reach a high monthly score of 95 or more!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5206,7 +5206,7 @@
       "devText": "Drive with great care all month long. Your goal is to achieve an overall monthly driving score of at least 95 for September.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5219,7 +5219,7 @@
       "devText": "Perfect Attendance",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5232,7 +5232,7 @@
       "devText": "Score 80 or higher on every school day!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5245,7 +5245,7 @@
       "devText": "Complete at least one good trip with a score of 80 or above every single school day. One qualifying trip per day is all you need!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5258,7 +5258,7 @@
       "devText": "Santa’s Co-Pilot",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5271,7 +5271,7 @@
       "devText": "Zero severe events from Dec 20 to 26!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5284,7 +5284,7 @@
       "devText": "Complete holiday trips from December 20 to 26 without any severe driving events. Stay safe and enjoy your festive travels!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5297,7 +5297,7 @@
       "devText": "Fresh Start",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5310,7 +5310,7 @@
       "devText": "Improve your monthly driving score or reach 80!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5323,7 +5323,7 @@
       "devText": "Start the year right by improving your score compared to last month. New drivers need to reach a monthly score above 80.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5336,7 +5336,7 @@
       "devText": "Weekend Vibe",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5349,7 +5349,7 @@
       "devText": "Complete 2/4/6 event-free weekend trips.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5362,7 +5362,7 @@
       "devText": "Complete 2/4/6 clean trips without any bad driving events over the weekend. Only event-free trips count toward your goal, so relax and take it easy!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5375,7 +5375,7 @@
       "devText": "Delivery Champion",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5388,7 +5388,7 @@
       "devText": "Complete 25/35/50 weekly trips with a score of 80+.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5401,7 +5401,7 @@
       "devText": "Complete 25/35/50 trips with a score of 80 or higher during week. Lower scores do not fail your challenge.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5414,7 +5414,7 @@
       "devText": "One Pedal Drive",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5427,7 +5427,7 @@
       "devText": "Complete 1/2/3 trips of at least 20 minutes with no hard braking events.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5440,7 +5440,7 @@
       "devText": "Complete 1/2/3 trips lasting at least 20 minutes each with zero hard braking events, depending on your level. Anticipate stops ahead smoothly!",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5453,7 +5453,7 @@
       "devText": "Easy Rider",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5466,7 +5466,7 @@
       "devText": "Drive 45/60/75 minutes in total with no hard braking or hard acceleration.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5479,7 +5479,7 @@
       "devText": "Maintain a calm drive for a total of 45/60/75 minutes across your trips. Avoid any hard braking or hard acceleration events to complete this peaceful challenge.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5492,7 +5492,7 @@
       "devText": "Delivery Legend",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5505,7 +5505,7 @@
       "devText": "Finish 100/150/200 trips with an 80+ score during month.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 611,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5518,7 +5518,7 @@
       "devText": "Complete 100/150/200 trips this month with a score of 80 or more. Trips below the threshold simply do not count.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 950,
           "maxLines": 3,
           "fontName": "Audi Type Display High",
@@ -5531,7 +5531,7 @@
       "devText": "included",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5544,7 +5544,7 @@
       "devText": "Activated",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1074,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5557,7 +5557,7 @@
       "devText": "Completed",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1074,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5570,7 +5570,7 @@
       "devText": "Earned",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 150,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5583,7 +5583,7 @@
       "devText": "Spent",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 150,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5596,7 +5596,7 @@
       "devText": "Current balance",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 202,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5609,7 +5609,7 @@
       "devText": "Season",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 172,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5622,7 +5622,7 @@
       "devText": "Go to challenges",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 465,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5635,7 +5635,7 @@
       "devText": "Your current balance:",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5648,7 +5648,7 @@
       "devText": "Earned: %1$d",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 182,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5668,7 +5668,7 @@
       "devText": "Trophies",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 474,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5681,7 +5681,7 @@
       "devText": "Location",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 469,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5694,7 +5694,7 @@
       "devText": "Unknown",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 469,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5707,7 +5707,7 @@
       "devText": "Total: %1$d",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 800,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5727,7 +5727,7 @@
       "devText": ": level %1$d",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 500,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5747,7 +5747,7 @@
       "devText": "No challenges yet. Start your first challenge from the ‘All’ or ‘Recommended’ tab",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1000,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
@@ -5760,7 +5760,7 @@
       "devText": "%1$d days left",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 400,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5780,7 +5780,7 @@
       "devText": "Filter",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 711,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5793,7 +5793,7 @@
       "devText": "Type",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 643,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5806,7 +5806,7 @@
       "devText": "Difficulty",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 643,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5819,7 +5819,7 @@
       "devText": "Regular",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 643,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5832,7 +5832,7 @@
       "devText": "Seasonal",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 643,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5845,7 +5845,7 @@
       "devText": "Level 1",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 643,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5858,7 +5858,7 @@
       "devText": "Level 2",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 643,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5871,7 +5871,7 @@
       "devText": "Level 3",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 643,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5884,7 +5884,7 @@
       "devText": "Clear all",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 322,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5897,7 +5897,7 @@
       "devText": "Apply",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 322,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5910,7 +5910,7 @@
       "devText": "No trophy transactions yet",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 2637,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5923,7 +5923,7 @@
       "devText": "bonus",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 600,
           "maxLines": 1,
           "fontName": "Audi Type Display High",
@@ -5936,7 +5936,7 @@
       "devText": "Earn more trophies to start this challenge",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 562,
           "maxLines": 1,
           "fontName": "Audi Type Display High Light",
@@ -5949,7 +5949,7 @@
       "devText": "Complete a few starter challenges in All tab to earn your first trophies and access exclusive seasonal challenges with higher rewards.",
       "variants": [
         {
-          "systemVariant": "AUDI_14_5",
+          "systemVariant": "AUDI_12_8",
           "maxWidth": 1603,
           "maxLines": 2,
           "fontName": "Audi Type Display High",
